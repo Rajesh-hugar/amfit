@@ -8,7 +8,7 @@ export async function postBmi(body) {
   if (!API_BASE) {
     return Promise.reject(new Error("API not configured"));
   }
-  const res = await fetch(`${API_BASE.replace(/\/$/, "")}/bmi`, {
+  const res = await fetch(`${API_BASE.replace(/\/$/, "")}/api/v1/bmi`, {
     method: "POST",
     headers: { "Content-Type": "application/json" },
     body: JSON.stringify(body),
